@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Full Stack Developer</title>
+
+    <style>
+        @import url('https://fonts.cdnfonts.com/css/star-wars');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #050505;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(#050505, #3533cd);
+            min-height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            box-shadow: 0px 10px 30px wheat;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav {
+            display: flex;
+        }
+
+        .eu {
+            display: flex;
+            gap: 30px;
+            text-align: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        a {
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 40px;
+            letter-spacing: 2px;
+            transition: 0.3s;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        a:hover {
+            transform: scale(1.1);
+        }
+
+        .oi {
+            color: #7a0df9;
+        }
+
+        .ola {
+            color: #050505;
+        }
+
+        .legal {
+            color: #7a0df9;
+        }
+
+        .mano {
+            color: red;
+        }
+
+        .oi:hover {
+            color: yellow;
+        }
+
+        .ola:hover {
+            color: white;
+        }
+
+        .legal:hover {
+            color: #050505;
+        }
+
+        .mano:hover {
+            color: orange;
+        }
+
+        header img {
+            width: 350px;
+            height: 350px;
+            object-fit: cover;
+            border: solid 4px #050505;
+            border-radius: 50%;
+        }
+
+        /* TIPOGRAFIA */
+        h3 {
+            color: #7a0df9;
+            font-size: 30px;
+            margin-bottom: 10px;
+            margin-top: 70px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            color: white;
+            font-size: 50px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 20px;
+            font-weight: 100;
+        }
+
+        h4 {
+            color: #3f0591;
+            font-size: 30px;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-weight: 100;
+        }
+
+        .azul {
+            color: #00678c;
+        }
+
+        .roxo {
+            color: #7a0df9;
+        }
+
+        p {
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            font-weight: 200;
+            font-size: 40px;
+            margin-top: 20px;
+        }
+
+        /* LINHAS */
+        hr {
+            width: 550px;
+            height: 4px;
+            border: none;
+            background-color: #7a0df9;
+            box-shadow: 0px 0px 15px #8B5CF6;
+            margin: 30px auto;
+        }
+
+        .m {
+            width: 70%;
+            margin-top: 80px;
+        }
+
+        .vertical {
+            width: 4px;
+            height: 750px;
+            background-color: #7a0df9;
+            border: none;
+            box-shadow: 0px 0px 15px #8B5CF6;
+            margin: 0;
+        }
+
+        .linha {
+            width: 850px;
+            margin-top: 40px;
+        }
+
+        /* CONTAINER PRINCIPAL SOBRE */
+        .container-principal {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 70px;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .sobre-area {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .sobre-area2 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+        }
+
+        .sobre-texto,
+        .sobre-texto2 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .lado-esquerdo,
+        .lado-esquerdo2 {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .icone {
+            width: 130px;
+            height: 130px;
+            margin: 0;
+        }
+
+        .icone2 {
+            width: 90px;
+            height: 90px;
+            margin: 0;
+        }
+
+        .sobre {
+            color: white;
+            font-size: 30px;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-weight: 100;
+        }
+
+        .mao {
+            color: white;
+            font-size: 28px;
+            line-height: 1.7;
+            max-width: 500px;
+            text-align: center;
+            margin-top: 30px;
+            font-weight: 100;
+            font-family: Arial, sans-serif;
+        }
+
+        .nao {
+            color: white;
+            font-size: 22px;
+            line-height: 1.7;
+            max-width: 400px;
+            text-align: center;
+            margin-top: 20px;
+            font-weight: 100;
+            font-family: Arial, sans-serif;
+        }
+
+        .contato {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin: 50px 0;
+            gap: 30px;
+        }
+
+        .contato-esquerda {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .carta {
+            width: 180px;
+            height: 180px;
+            background-color: #3f0591;
+            object-fit: contain;
+            border-radius: 100px;
+        }
+
+        #oi {
+            text-align: left;
+            margin-top: 0;
+        }
+
+        .icones-esquerda {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 15px;
+            margin: 50px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            padding-right: 750px;
+        }
+
+        .icone-social {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            left: 30px;
+        }
+
+        .icone-social:hover {
+            transform: scale(1.1);
+        }
+
+        /* TECNOLOGIAS */
+        .tecnologias {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            margin: 60px auto;
+            width: 90%;
+            max-width: 900px;
+        }
+
+        .titulo-tec {
+            color: #7a0df9;
+            font-size: 28px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .caixa-tec {
+            width: 100%;
+            border: 2px solid #3533cd;
+            border-radius: 14px;
+            padding: 30px;
+            box-shadow: 0 0 20px #3533cd55;
+        }
+
+        .grid-tec {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            justify-items: center;
+            align-items: center;
+        }
+
+        .item-tec {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .item-tec img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            border: none;
+            border-radius: 0;
+            margin: 0;
+        }
+
+        .item-tec span {
+            color: white;
+            font-size: 13px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        /* RESPONSIVIDADE */
+        @media (max-width: 768px) {
+            header img {
+                margin: 0;
+            }
+
+            .eu {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            a {
+                font-size: 30px;
+            }
+
+            .container-principal {
+                flex-direction: column;
+            }
+
+            .vertical {
+                width: 80%;
+                height: 4px;
+                margin: 30px auto;
+            }
+
+            .grid-tec {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+
+            .caixa-tec {
+                padding: 20px;
+            }
+
+            .mao,
+            .nao {
+                font-size: 20px;
+                padding: 0 20px;
+            }
+
+            hr {
+                width: 90%;
+            }
+
+            .linha {
+                width: 90%;
+            }
+
+            .icone-social {
+                width: 50px;
+                height: 50px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .grid-tec {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            h2 {
+                font-size: 35px;
+            }
+
+            h3 {
+                font-size: 24px;
+                margin-right: 0;
+            }
+
+            .icone,
+            .icone2 {
+                width: 70px;
+                height: 70px;
+            }
+
+            .carta {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul class="eu">
+                <li><a class="oi" href="#">Inicio</a></li>
+                <li><a class="ola" href="#"><span class="roxo">Sobre</span> <span class="azul">Mim</span></a></li>
+                <li><a class="legal" href="#">Contato</a></li>
+                <li><a class="mano" href="#"><span class="roxo">O que</span> <span class="azul">uso</span></a></li>
+            </ul>
+        </nav>
+        <img src="img/Erick.jpeg" alt="Foto Erick">
+    </header>
+
+    <main>
+        <h3>OLÁ, EU SOU</h3>
+        <h2>
+            Desenvolvedor
+            <span class="roxo">Full Stack</span>
+        </h2>
+        <hr>
+        <p>Desenvolvendo ideias, criando soluções.</p>
+        <hr class="m">
+
+        <div class="container-principal">
+            <div class="sobre-area">
+                <div class="sobre-texto">
+                    <div class="lado-esquerdo">
+                        <img class="icone" src="img/pessoa.png" alt="Ícone pessoa">
+                        <h3 class="sobre">Sobre mim</h3>
+                    </div>
+                    <p class="mao">
+                        Sou um desenvolvedor apaixonado por tecnologia e criação de experiências digitais modernas.
+                        Tenho experiência em desenvolvimento web e mobile, trabalhando com tecnologias como HTML, CSS,
+                        JavaScript, React, React Native, PHP e MySQL. Gosto de transformar ideias em projetos
+                        funcionais,
+                        criativos e visualmente profissionais, sempre buscando unir design, performance e uma ótima
+                        experiência para o usuário.
+                    </p>
+                </div>
+            </div>
+
+            <hr class="vertical">
+
+            <div class="sobre-area2">
+                <div class="sobre-texto2">
+                    <div class="lado-esquerdo2">
+                        <img class="icone2" src="img/phone.png" alt="Mobile">
+                        <h4>Desenvolvimento Mobile</h4>
+                    </div>
+                    <p class="nao">
+                        Aplicações mobile para Android e iOS com ótima experiência.
+                    </p>
+                </div>
+                <div class="sobre-texto2">
+                    <div class="lado-esquerdo2">
+                        <img class="icone2" src="img/banco.png" alt="Soluções">
+                        <h4>Soluções complementares</h4>
+                    </div>
+                    <p class="nao">
+                        Do planejamento à entrega: projetos completos e eficientes.
+                    </p>
+                </div>
+                <div class="sobre-texto2">
+                    <div class="lado-esquerdo2">
+                        <img class="icone2" src="img/pc.png" alt="Web">
+                        <h4>Desenvolvimento Web</h4>
+                    </div>
+                    <p class="nao">
+                        Criação de sites e sistemas modernos e responsivos.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <hr class="linha">
+
+        <div class="contato">
+            <div class="contato-esquerda">
+                <img class="carta" src="img/carta.img" alt="">
+                <h2 id="oi">Contato</h2>
+            </div>
+
+            <div class="icones-esquerda">
+                <img class="icone-social" src="img/telephone-call.png" alt="Telefone">
+                <p>(11) 97037-3396</p>
+                <img class="icone-social" src="img/email.png" alt="Email">
+                <p>erickalipiosantos@gmail.com</p>
+                <img class="icone-social" src="img/maps.png" alt="Mapa">
+                <p>Brasil</p>
+                <img class="icone-social" src="img/git.png" alt="GitHub">
+                <p>https://github.com/erichiwh8i</p>
+                <img class="icone-social" src="img/lin.png" alt="LinkedIn">
+                <p>https://www.linkedin.com/in/erick-camilo-31917736a/</p>
+            </div>
+        </div>
+
+        <hr class="linha">
+
+        <section class="tecnologias">
+            <h3 class="titulo-tec">TECNOLOGIAS <span style="color:white">QUE</span> UTILIZO</h3>
+
+            <div class="caixa-tec">
+                <div class="grid-tec">
+                    <div class="item-tec"><img src="img/html.png" alt="HTML"><span>HTML</span></div>
+                    <div class="item-tec"><img src="img/css.png" alt="CSS"><span>CSS</span></div>
+                    <div class="item-tec"><img src="img/script.png" alt="JavaScript"><span>JAVASCRIPT</span></div>
+                    <div class="item-tec"><img src="img/py.png" alt="Python"><span>PYTHON</span></div>
+                    <div class="item-tec"><img src="img/node.png" alt="Node.js"><span>NODE.JS</span></div>
+                    <div class="item-tec"><img src="img/react.png" alt="React Native"><span>REACT-NATIVE</span></div>
+                    <div class="item-tec"><img src="img/php.png" alt="PHP"><span>PHP</span></div>
+                    <div class="item-tec"><img src="img/my.png" alt="MySQL"><span>MySQL</span></div>
+                </div>
+            </div>
+
+            <div class="caixa-tec">
+                <div class="grid-tec">
+                    <div class="item-tec"><img src="img/iot.png" alt="IOT"><span>IOT</span></div>
+                    <div class="item-tec"><img src="img/cpp.png" alt="C++"><span>C++</span></div>
+                    <div class="item-tec"><img src="img/firebase.png" alt="Firebase"><span>FireBase</span></div>
+                    <div class="item-tec"><img src="img/vscode.png" alt="VS Code"><span>VS Code</span></div>
+                    <div class="item-tec"><img src="img/git.png" alt="GitHub"><span>GitHub</span></div>
+                    <div class="item-tec"><img src="img/git2.png" alt="GIT"><span>GIT</span></div>
+                    <div class="item-tec"><img src="img/figma.png" alt="Figma"><span>FIGMA</span></div>
+                    <div class="item-tec"><img src="img/arduino.png" alt="Arduino"><span>Arduino/UNO</span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
