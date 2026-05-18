@@ -24,12 +24,16 @@
             background: linear-gradient(#050505, #3533cd);
             min-height: 300px;
             display: flex;
-            justify-content: center;
+            justify-content: flex-start;
+            /* ALTERADO: Empurra o menu de links para a extrema esquerda */
             align-items: center;
             gap: 60px;
             box-shadow: 0px 10px 30px wheat;
-            padding: 20px;
+            padding: 20px 20px 20px 80px;
+            /* ADICIONADO: 80px na esquerda para o menu não ficar colado na borda da tela */
             flex-wrap: wrap;
+            position: relative;
+            overflow: hidden;
         }
 
         nav {
@@ -39,16 +43,20 @@
         /* MENU DE NAVEGAÇÃO AJUSTADO: 2 em cima e 2 embaixo com bolinha */
         .eu {
             display: grid;
-            grid-template-columns: repeat(2, auto); /* Forma 2 colunas exatas */
-            gap: 20px 50px; /* Espaço vertical e horizontal entre os itens */
-            list-style: disc; /* Ativa as bolinhas tradicionais de lista */
-            padding-left: 25px; /* Abre espaço para as bolinhas não sumirem */
+            grid-template-columns: repeat(2, auto);
+            /* Forma 2 colunas exatas */
+            gap: 20px 50px;
+            /* Espaço vertical e horizontal entre os itens */
+            list-style: disc;
+            /* Ativa as bolinhas tradicionais de lista */
+            padding-left: 25px;
+            /* Abre espaço para as bolinhas não sumirem */
             align-items: center;
         }
 
         .eu li {
-            color: #7a0df9; /* Deixa as bolinhas com a cor roxa estilosa do seu tema */
-            font-size: 30px; /* Ajusta o tamanho da bolinha */
+            color: #7a0df9;
+            font-size: 30px;
         }
 
         a {
@@ -60,7 +68,8 @@
             font-weight: bold;
             display: inline-block;
             vertical-align: middle;
-            margin-left: 8px; /* Dá um leve distanciamento entre a bolinha e o texto */
+            margin-left: 8px;
+            /* Dá um leve distanciamento entre a bolinha e o texto */
         }
 
         a:hover {
@@ -105,6 +114,9 @@
             object-fit: cover;
             border: solid 4px #050505;
             border-radius: 50%;
+            position: absolute;
+            top: -20px;
+            right: -20px;/
         }
 
         /* TIPOGRAFIA */
@@ -267,11 +279,13 @@
         .contato {
             display: flex;
             flex-direction: column;
-            align-items: flex-start; /* Alinha todo o bloco de contatos à esquerda */
+            align-items: flex-start;
+            /* Alinha todo o bloco de contatos à esquerda */
             justify-content: center;
             margin: 50px auto;
             gap: 30px;
-            width: 850px; /* Ajusta à largura da sua linha (.linha) */
+            width: 850px;
+            /* Ajusta à largura da sua linha (.linha) */
             padding-left: 10px;
         }
 
@@ -302,7 +316,8 @@
             display: flex;
             flex-direction: column;
             justify-content: center;
-            align-items: flex-start; /* Mantém as informações perfeitamente no canto esquerdo */
+            align-items: flex-start;
+            /* Mantém as informações perfeitamente no canto esquerdo */
             gap: 15px;
             margin-top: 10px;
             margin-bottom: 20px;
@@ -396,7 +411,8 @@
             }
 
             .eu {
-                grid-template-columns: 1fr; /* Em telas móveis passa a ser uma coluna só por segurança */
+                grid-template-columns: 1fr;
+                /* Em telas móveis passa a ser uma coluna só por segurança */
                 gap: 15px;
             }
 
@@ -510,7 +526,8 @@
                     <p class="mao">
                         Sou um desenvolvedor apaixonado por tecnologia e criação de experiências digitais modernas.
                         Tenho experiência em desenvolvimento web e mobile, trabalhando com tecnologias como HTML, CSS,
-                        JavaScript, React, React Native, PHP e MySQL. Gosto de transformar ideias em projetos funcionais,
+                        JavaScript, React, React Native, PHP e MySQL. Gosto de transformar ideias em projetos
+                        funcionais,
                         criativos e visualmente profissionais, sempre buscando unir design, performance e uma ótima
                         experiência para o usuário.
                     </p>
